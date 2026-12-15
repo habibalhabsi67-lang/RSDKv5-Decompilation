@@ -173,7 +173,7 @@ jobs:
       - name: Cleanup
         run: rm $PWD/Sonic-Mania-Decompilation/dependencies/RSDKv5
       - name: Upload artifact Android
-        uses: actions/upload-artifact@v4
+        uses: actions/upload-artifact@v4 
         with:
           name: v5-android
           path: artifacts
